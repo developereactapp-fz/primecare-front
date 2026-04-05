@@ -1,0 +1,17 @@
+frontend - Git 
+git init - Initiate the github
+git add . - add the new commit to git
+git commit -m "final changes before pull" - to commit the new updates in git
+git push - to push the code to the git for new updates
+npm start - to start the frontend UI in local
+X-----------------------X------------------------X-----------------------X----------------------X
+
+backend - Git 
+git init - Initiate the github
+git add . - add the new commit to git
+git commit -m "Initial backend setup" - to commit the new updates in git
+git push - to push the code to the git for new updates
+node server.js - to start the backend server in local
+
+
+npm run build - this is the cmd to build the public_html code file for live.
