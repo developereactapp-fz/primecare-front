@@ -96,8 +96,8 @@ export default function Footer() {
 
           <p>
             <FaEnvelope />
-            <a href="mailto:dispatch@primecaretransportations.com">
-              Dispatch@primecaretransportations.com
+            <a href="mailto:info@primecaretransportations.com">
+              Info@primecaretransportations.com
             </a>
           </p>
 

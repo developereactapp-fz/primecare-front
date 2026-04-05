@@ -100,7 +100,7 @@ export default function BookingHeader() {
               </div>
             </a>
 
-            <a href="mailto:dispatch@primecaretransportations.com"  
+            <a href="mailto:info@primecaretransportations.com"  
               className={`booking-card orange ${
               inView ? "animate-up-Serving" : ""
             }`}
@@ -111,7 +111,7 @@ export default function BookingHeader() {
               <div className="card-content">
                 <h4>Email</h4>
                 <p>
-                  Dispatch@primecaretransportations.com
+                  Info@primecaretransportations.com
                 </p>
               </div>
             </a>

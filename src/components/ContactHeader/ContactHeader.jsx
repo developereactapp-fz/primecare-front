@@ -80,7 +80,7 @@ export default function ContactInfo() {
           </a>
 
           {/* EMAIL CARD */}
-          <a href="mailto:dispatch@primecaretransportations.com"  
+          <a href="mailto:info@primecaretransportations.com"  
               className={`contact-card orange ${
               inView ? "animate-up-Serving" : ""
             }`}
@@ -90,7 +90,7 @@ export default function ContactInfo() {
             </span>
             <h4>Email</h4>
             <p>
-             Dispatch@primecaretransportations.com
+             Info@primecaretransportations.com
             </p>
           </a>
 
