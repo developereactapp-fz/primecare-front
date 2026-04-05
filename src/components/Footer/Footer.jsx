@@ -71,7 +71,7 @@ export default function Footer() {
           <ul>
             <li><NavLink to="/">Home</NavLink></li>
             <li><NavLink to="/about-us">About Us</NavLink></li>
-            {/* <li><NavLink to="/fleet">Our Fleet</NavLink></li> */}
+            <li><NavLink to="/fleet">Our Fleet</NavLink></li>
             <li><NavLink to="/services">Services</NavLink></li>
             <li><NavLink to="/service-areas">Service Areas</NavLink></li>
             <li><NavLink to="/reservation">Reservation</NavLink></li>
